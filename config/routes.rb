@@ -6,7 +6,7 @@ Rails.application.routes.draw do
   get "up" => "rails/health#show", as: :rails_health_check
   namespace :api do
     scope :v1 do
-      resources :projects do
+      resources :projects, only: [:index, :create, :show, :update, :destroy] do
         member do
           patch :archive
         end
