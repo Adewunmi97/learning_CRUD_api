@@ -37,7 +37,7 @@ module Api
       private
 
       def project_params
-        params.require(:project).permit(:name, :description, :status, :start_date, :end_date)
+        params.require(:project).permit(:name, :description, :status, :start_date, :end_date, :budget, :priority)
       end
 
       def set_project
